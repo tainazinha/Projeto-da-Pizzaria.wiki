@@ -4,8 +4,8 @@
 
 # Equipe 
 
-|Nome | Função|
-| ----- | ------------ | 
+|Nome | Função| Responsabilidade |
+| ----- | ------------ | ----------- |
 |Desenvolvedor | Miguel |
 |Gerente de Projeto | Tainá    |
 |Redator técnico | Gustavo |
