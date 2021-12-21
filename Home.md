@@ -8,8 +8,13 @@
 
 | ----- | ------------ | 
 
+
 |Desenvolvedor | Miguel |
+
 |Gerente de Projeto | Tainá    |
+
 |Redator técnico | Gustavo |
+
 |Coach | Maria Eduarda |
+
 |Analista de teste| Débora Raquel|
