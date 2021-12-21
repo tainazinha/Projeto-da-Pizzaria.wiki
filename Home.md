@@ -17,4 +17,4 @@
 
 |Coach | Maria Eduarda |
 
-|Analista de teste| Débora Raquel|
+|Analista de teste | Débora Raquel|
