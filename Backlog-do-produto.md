@@ -5,7 +5,7 @@
 |US02|Eu como cliente desejo visualizar o cardápio|x|x|
 |US03|Eu como cliente desejo agendar meus pedidos |x|x|
 |US04|Eu como cliente desejo dividir a conta de pedidos com outras pessoas |x|x|
-|US05|Eu como cliente desejo visualizar o entregador de meus pedidos|x|x|
+|US05|Eu como cliente desejo visualizar quem entregará meus pedidos|x|x|
 |US06|Eu como proprietário desejo visualizar total de vendas da semana|x|x|
 |US07|Eu como proprietário desejo visualizar informações do cliente|x|x|
 |US08|Eu como proprietário desejo visualizar gastos do mês |x|x|
