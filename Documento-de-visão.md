@@ -20,22 +20,38 @@
 # Recursos do produto
 
 ### Armazenar informações da pizzaria
-O sistema organiza e armazena informações dos:
+O sistema organiza e armazena informações de cadastro dos:
 * Clientes
 * Funcionários
 * Pedidos
 * Produtos
-* Pizzaria
+* Pizzarias
 
 ### Feedback do cliente
 Os clientes podem avaliar a comida, mandar reclamações e aconselhar o que precisa ser melhorado.
 
 ### ver informações da pizzaria
-O gerente pode visualizar informações sobre as pizzas como :
+O gerente pode visualizar informações sobre as pizzas organizadas em dia, semana, mês e ano como :
 * lucro 
+* Quantidade de produtos pedidos
+* Produto mais e menos pedido
 * despesas
 * Cardápio
-* Quantidade de pedidos feitos naquela pizzaria.
+* Quantidade de pedidos feitos naquela pizzaria
+
+### ver informações do pedido 
+Os clientes e funcionários podem ver todas as informações relacionadas ao pedido tais como :
+* Quantidade de pedidos para serem finalizados
+* tempo de envio do pedido
+* Produtos escolhidos no pedido
+* Valor total do pedido
+* Valor individual e quantidade de produtos pedidos 
+* Visualizar descontos ou promoções de produtos
+* Visualizar quem é o motoboy ou placa da moto ou carro
+* o cliente pode agendar horário de entrega
+
+### Caixa 
+Funcionários podem ver quantidade de pedidos feitos e o valor total recebido no dia  
 
 
 
