@@ -1,13 +1,44 @@
-# Documento da visão
+# documento de visão
 
-## propósito
-Ajudar galego na administração de suas pizzarias também na definição e organização de suas características sobre o desenvolvimento e solução da pizzaria
+# Introdução 
 
-## Escopo
-Este projeto tem como objetivo ajudar galego com suas pizzarias 
+## Propósito
+> Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução para Pizzaria do Galego além de tentar coordenar as informações das pizzarias.
 
-## introdução
+## Escopo 
+> Este projeto tem como requisitos suprir a necessidade de controle e gerenciamento da Pizzaria do Galego desta maneira maximizando o produção e envio de pedidos.
 
-## Posição
+# Posição 
 
-### oportunidade
+## Oportunidade
+> Este projeto surgiu devido a pandemia que contribuil de maneira significativa para o aumento do delivery sendo assim sobrecarregado as empresas de delivery já existentes, fazendo com que elas tenham que buscar novas formas de se organizar e gerenciar suas produções.
+
+## instrução do problema
+
+# Visão geral do produto
+
+## perspectiva do produto
+
+# Recursos do produto
+
+### Armazenar informações da pizzaria
+O sistema organiza e armazena informações dos:
+* Clientes
+* Funcionários
+* Pedidos
+* Produtos
+* Pizzaria
+
+### Feedback do cliente
+Os clientes podem avaliar a comida, mandar reclamações e aconselhar o que precisa ser melhorado.
+
+### ver informações da pizzaria
+O gerente pode visualizar informações sobre as pizzas como :
+* lucro 
+* despesas
+* Cardápio
+* Quantidade de pedidos feitos naquela pizzaria.
+
+
+
+
