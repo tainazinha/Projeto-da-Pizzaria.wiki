@@ -13,7 +13,7 @@
 ## Oportunidade
 > Este projeto surgiu devido a pandemia que contribuil de maneira significativa para o aumento do delivery sendo assim sobrecarregado as empresas de delivery já existentes, fazendo com que elas tenham que buscar novas formas de se organizar e gerenciar suas produções.
 
-## instrução do problema
+## introdução do problema
 
 # Visão geral do produto
 
