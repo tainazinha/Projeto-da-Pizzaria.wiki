@@ -53,7 +53,10 @@ Os clientes e funcionários podem ver todas as informações relacionadas ao ped
 * o cliente pode agendar horário de entrega
 
 ### Caixa 
-Funcionários podem ver quantidade de pedidos feitos e o valor total recebido no dia  
+Funcionários podem ver quantidade de pedidos feitos e o valor total recebido no dia 
+
+### Estatística e análise
+O proprietário pode ver um gráfico com as informações relacionadas aos dias e (quantidade de pedidos, valor de cada pedido, qual produto saiu mais em cada pedido, quais os dias que saem mais pedidos, quais os horários do dia que saem mais pedidos).
 
 
 
