@@ -27,7 +27,7 @@ O sistema organiza e armazena informações de cadastro dos:
 * Funcionários
 * Pedidos
 * Produtos
-* Pizzarias
+
 
 ### Feedback do cliente
 Os clientes podem avaliar a comida, mandar reclamações e aconselhar o que precisa ser melhorado.
@@ -35,8 +35,6 @@ Os clientes podem avaliar a comida, mandar reclamações e aconselhar o que prec
 ### ver informações da pizzaria
 O gerente pode visualizar informações sobre as pizzas organizadas em dia, semana, mês e ano como :
 * lucro 
-* Quantidade de produtos pedidos
-* Produto mais e menos pedido
 * despesas
 * Cardápio
 * Quantidade de pedidos feitos naquela pizzaria
@@ -55,8 +53,10 @@ Os clientes e funcionários podem ver todas as informações relacionadas ao ped
 ### Caixa 
 Funcionários podem ver quantidade de pedidos feitos e o valor total recebido no dia 
 
-### Estatística e análise
-O proprietário pode ver um gráfico com as informações relacionadas aos dias e (quantidade de pedidos, valor de cada pedido, qual produto saiu mais em cada pedido, quais os dias que saem mais pedidos, quais os horários do dia que saem mais pedidos).
+### Fazer pedido
+Cliente pode editar seu pedido de acordo com as opções, pode adicionar ou modificar molhos, queijo,  recheio, massa.
+
+
 
 
 
