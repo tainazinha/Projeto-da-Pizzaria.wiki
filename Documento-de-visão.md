@@ -7,8 +7,6 @@
 > Este projeto tem como requisitos suprir a necessidade de controle e gerenciamento da Pizzaria do Galego desta maneira maximizando o produção e envio de pedidos.
 
 
-## Diagrama de casos de uso
-
 
 
 # Posição 
@@ -64,5 +62,6 @@ Cliente pode editar seu pedido de acordo com as opções, pode adicionar ou modi
 
 
 
-
+## Diagrama de casos de uso
+![](https://drive.google.com/file/d/1SLrbDt3LdfUk4EOUkfm7OcgFSs0RY_k5/view?usp=drivesdk)
 
