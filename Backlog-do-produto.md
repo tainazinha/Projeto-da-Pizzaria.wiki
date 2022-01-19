@@ -3,7 +3,7 @@
 |-------------|---------|---------|------|
 |US01|Eu como cliente desejo visualizar o preço total de meus pedidos|x|x|
 |US02|Eu como cliente desejo visualizar o cardápio|x|x|
-|US03|Eu como cliente desejo agendar meus pedidos |x|x|
+|US03|Eu como cliente desejo fazer pedido |x|x|
 |US04|Eu como cliente desejo dividir a conta de pedidos com outras pessoas |x|x|
 |US05|Eu como cliente desejo visualizar quem entregará meus pedidos|x|x|
 |US06|Eu como proprietário desejo visualizar total de vendas da semana|x|x|
