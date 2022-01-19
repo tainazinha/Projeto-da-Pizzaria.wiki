@@ -63,4 +63,4 @@ Cliente pode editar seu pedido de acordo com as opções, pode adicionar ou modi
 
 
 ## Diagrama de casos de uso
-![https://drive.google.com/file/d/1-1QVAUDcEWwwlaGyc5JTB8iwZMAbhCeC/view?usp=drivesdk](https://drive.google.com/file/d/1-1QVAUDcEWwwlaGyc5JTB8iwZMAbhCeC/view?usp=drivesdk)
+https://drive.google.com/file/d/1-1QVAUDcEWwwlaGyc5JTB8iwZMAbhCeC/view?usp=drivesdk
