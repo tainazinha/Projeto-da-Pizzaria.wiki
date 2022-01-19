@@ -6,6 +6,11 @@
 ## Escopo 
 > Este projeto tem como requisitos suprir a necessidade de controle e gerenciamento da Pizzaria do Galego desta maneira maximizando o produção e envio de pedidos.
 
+
+## Diagrama de casos de uso
+
+
+
 # Posição 
 
 ## Oportunidade
