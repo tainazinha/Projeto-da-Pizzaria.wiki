@@ -58,9 +58,3 @@ Funcionários podem ver quantidade de pedidos feitos e o valor total recebido no
 
 ### Fazer pedido
 Cliente pode editar seu pedido de acordo com as opções, pode adicionar ou modificar molhos, queijo,  recheio, massa.
-
-
-
-
-## Diagrama de casos de uso
-https://drive.google.com/file/d/1-1QVAUDcEWwwlaGyc5JTB8iwZMAbhCeC/view?usp=drivesdk
