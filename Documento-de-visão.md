@@ -53,7 +53,7 @@ Os clientes e funcionários podem ver todas as informações relacionadas ao ped
 * Visualizar quem é o motoboy ou placa da moto ou carro
 * o cliente pode agendar horário de entrega
 
-### Caixa 
+### visualizar vendas
 Funcionários podem ver quantidade de pedidos feitos e o valor total recebido no dia 
 
 ### Fazer pedido
