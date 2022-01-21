@@ -15,8 +15,19 @@
 > Este projeto surgiu devido a pandemia que contribuiu de maneira significativa para o aumento do delivery sendo assim sobrecarregado as empresas de delivery já existentes, fazendo com que elas tenham que buscar novas formas de se organizar e gerenciar suas produções.
 
 ## introdução do problema
-
-
+  |   O      | Não conseguir visualizar |
+  |Problema  | quem irá entregar o      |
+  |Seria     | pedido                   |
+  |_____________________________________|
+  |          |                          |
+  |Que afeta | Clientes                 |       
+  |_____________________________________|
+  |  Cujo    | Dúvidas em relação ao    |
+  |Impacto é | entregador               |
+  |_____________________________________|
+  | E uma boa| Mostrar uma foto, ou dar |
+  | solução  | dicas sobre o perfil     |
+  | Seria    |físico do entregador(a)   |
 
 # Visão geral do produto
 
