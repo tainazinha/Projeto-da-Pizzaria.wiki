@@ -12,4 +12,4 @@
 ## visão lógica
 
 ### classes
-
+![](https://github.com/tainazinha/Projeto-da-Pizzaria/blob/main/IMG-20220121-WA0038.jpg)
