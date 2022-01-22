@@ -7,7 +7,7 @@
 > Este artefato documenta a arquitetura a ser implementada no software e abrange assuntos relacionados visões de casos de uso e lógica(classes).
 
 # Visão geral dos casos de uso
-![](https://github.com/tainazinha/Projeto-da-Pizzaria/blob/main/IMG-20220119-WA0011~2.jpg)
+
 
 ## visão lógica
 
